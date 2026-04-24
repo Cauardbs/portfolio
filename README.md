@@ -1,36 +1,127 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio — Cauã Rodrigues
 
-## Getting Started
+[English below ⬇️](#english)
 
-First, run the development server:
+Portfólio pessoal bilíngue (PT/EN) de **Cauã Rodrigues de Barros**, Desenvolvedor Front-End Júnior baseado em Recife, PE. Disponível para oportunidades remotas.
+
+🌐 **Online:** _em breve_
+📫 **Contato:** cauardbs@gmail.com · [LinkedIn](https://www.linkedin.com/in/cauã-rodrigues-b350bb263/) · [GitHub](https://github.com/Cauardbs)
+
+## Stack
+
+- **Next.js 16** (App Router) + **TypeScript**
+- **Tailwind 4** + **shadcn/ui** (Base UI)
+- **next-themes** para dark/light com default dark
+- i18n nativo do Next (PT/EN) com dicionários estáticos
+- **Resend** para o formulário de contato (3k emails/mês grátis)
+- **Framer Motion** para reveal on scroll (respeitando `prefers-reduced-motion`)
+- **react-hook-form + zod** para validação de formulário
+- Gerador de **OG image** dinâmica via `next/og`
+- Deploy na **Vercel**
+
+## Rodando localmente
+
+Requisitos: Node 20+, npm.
 
 ```bash
+# 1. Instalar dependências
+npm install
+
+# 2. Copiar variáveis de ambiente
+cp .env.local.example .env.local
+# Preencha RESEND_API_KEY em .env.local para testar o formulário
+
+# 3. Dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000). O proxy redireciona automaticamente para o locale preferido (`/pt` ou `/en`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Comando | Ação |
+|---|---|
+| `npm run dev` | Dev server com hot reload |
+| `npm run build` | Build de produção |
+| `npm run start` | Serve o build de produção |
+| `npm run lint` | Lint com ESLint |
 
-## Learn More
+## Deploy na Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Push do repo para o GitHub.
+2. Importar o projeto em [vercel.com/new](https://vercel.com/new).
+3. Adicionar variáveis de ambiente no painel da Vercel:
+   - `RESEND_API_KEY` — sua API key do [Resend](https://resend.com)
+   - `CONTACT_TO_EMAIL` — email que vai receber as mensagens
+   - `NEXT_PUBLIC_SITE_URL` — URL pública final (ex: `https://cauardbs.vercel.app`)
+   - `CONTACT_FROM_EMAIL` (opcional) — sender verificado no Resend
+4. Deploy automático do `main`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estrutura
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+app/
+  [locale]/
+    dictionaries/        # pt.json e en.json
+    layout.tsx           # root layout com providers
+    page.tsx             # landing single-page
+    not-found.tsx        # 404 bilíngue
+    opengraph-image.tsx  # OG image dinâmica por locale
+  api/contact/route.ts   # Resend
+  robots.ts · sitemap.ts
+components/
+  sections/              # hero, about, skills, projects, experience, education, contact
+  ui/                    # shadcn
+  brand-icons.tsx        # GitHub, LinkedIn, WhatsApp SVGs
+  navbar.tsx · footer.tsx · theme-toggle.tsx · locale-toggle.tsx
+content/
+  projects.ts · skills.ts
+lib/
+  i18n.ts · rate-limit.ts · utils.ts
+  validations/contact.ts
+proxy.ts                 # roteamento de locale (antigo middleware.ts)
+docs/superpowers/
+  specs/                 # design spec
+  plans/                 # implementation plan
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## English
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Personal bilingual portfolio (PT/EN) for **Cauã Rodrigues de Barros**, Junior Front-End Developer based in Recife, Brazil. Open to remote opportunities.
+
+🌐 **Live:** _coming soon_
+📫 **Contact:** cauardbs@gmail.com · [LinkedIn](https://www.linkedin.com/in/cauã-rodrigues-b350bb263/) · [GitHub](https://github.com/Cauardbs)
+
+### Stack
+
+- **Next.js 16** (App Router) + **TypeScript**
+- **Tailwind 4** + **shadcn/ui** (Base UI)
+- **next-themes** for dark/light (dark by default)
+- Native Next.js i18n (PT/EN) with static dictionaries
+- **Resend** for contact form (3k emails/month free)
+- **Framer Motion** for scroll reveals (respects `prefers-reduced-motion`)
+- **react-hook-form + zod** for form validation
+- Dynamic **OG image** generation via `next/og`
+- **Vercel** deployment
+
+### Running locally
+
+Requires Node 20+ and npm.
+
+```bash
+npm install
+cp .env.local.example .env.local  # fill RESEND_API_KEY
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). The proxy redirects to your preferred locale (`/pt` or `/en`).
+
+### Deploying to Vercel
+
+Push to GitHub, import on [vercel.com/new](https://vercel.com/new), set env vars (`RESEND_API_KEY`, `CONTACT_TO_EMAIL`, `NEXT_PUBLIC_SITE_URL`), and you're live.
+
+---
+
+Built with Next.js, Tailwind and shadcn/ui.
