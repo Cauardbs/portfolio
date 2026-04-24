@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Cauã Rodrigues — Junior Front-End Developer",
+    "description": "Junior Front-End Developer based in Recife, Brazil. I build web interfaces with React, Next.js and TypeScript. Available for remote work."
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "contact": "Contact",
+    "skipToContent": "Skip to content",
+    "toggleTheme": "Toggle theme",
+    "toggleLocale": "Toggle language"
+  },
+  "hero": {
+    "name": "Cauã Rodrigues",
+    "title": "Junior Front-End Developer",
+    "pitch": "I build web interfaces with React, Next.js and a focus on the details that convert.",
+    "ctaProjects": "See projects",
+    "ctaContact": "Get in touch",
+    "location": "Recife, Brazil • Remote",
+    "available": "Open to new opportunities"
+  },
+  "about": {
+    "title": "About",
+    "p1": "I'm a front-end developer with hands-on experience in React.js, Next.js, JavaScript, HTML5 and CSS3, working on freelance and academic projects since January 2024. I'm comfortable with agile methodologies (Scrum), REST API integration, and building responsive, reusable interfaces.",
+    "p2": "I completed my Associate's Degree in Systems Analysis and Development at FIAP in February 2026. I'm looking for a junior role in a product-focused team where I can contribute, grow technically, and deliver real value to users."
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "My day-to-day tech stack",
+    "frontend": "Front-End",
+    "backend": "Back-End",
+    "tools": "Tools & Practices"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Products I've built",
+    "viewLive": "Live",
+    "viewCode": "Code",
+    "codeOnRequest": "Code on request",
+    "inProduction": "In production",
+    "academic": "Academic",
+    "lumi": {
+      "name": "Lumi",
+      "category": "SaaS in production",
+      "description": "MicroSaaS for aesthetic clinics in Recife. Scheduling, client records, automated WhatsApp reminders, session package tracking and recurring Pix billing.",
+      "b1": "Multi-tenant architecture with Row-Level Security per clinic in Postgres",
+      "b2": "WhatsApp integration for automatic reminders 24h before appointments",
+      "b3": "Session package system with auto-consume when scheduling",
+      "b4": "Recurring billing via Pix (Asaas) with confirmation webhook"
+    },
+    "saude": {
+      "name": "Emotional Health Platform",
+      "category": "Academic project — FIAP",
+      "description": "Full-stack application built to solve a real challenge proposed by a FIAP industry partner. Admin dashboard in React consuming a Spring Boot REST API.",
+      "b1": "React dashboard consuming REST endpoints for real-time data display",
+      "b2": "Java 17 + Spring Boot API with Spring Security authentication",
+      "b3": "Persistence with Spring Data JPA and relational modeling with referential integrity",
+      "b4": "Incremental delivery via Scrum (Sprints) with Design Patterns and Clean Code"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Professional journey",
+    "freelance": {
+      "role": "Front-End Developer — Freelance",
+      "period": "Jan 2024 – Present",
+      "location": "Recife / Remote",
+      "b1": "Built responsive web pages and applications with React.js, Next.js, HTML5 and CSS3, ensuring consistent experience across desktop and mobile",
+      "b2": "Created reusable React components applying best practices for code organization and separation of concerns",
+      "b3": "Implemented interaction logic and data consumption via JavaScript, connecting interfaces to REST APIs",
+      "b4": "Led requirements gathering directly with clients, translating business needs into technical deliverables on schedule"
+    }
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "Academic background",
+    "fiap": {
+      "degree": "Associate's Degree in Systems Analysis and Development",
+      "institution": "FIAP — São Paulo (Online)",
+      "period": "Completed in Feb 2026",
+      "description": "Full training in systems development with focus on market practices: Java, Spring Boot, React, relational databases, agile methodologies and real projects in partnership with companies."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's talk",
+    "intro": "I'm open to junior front-end opportunities (remote or Recife). Reach out via the form or any of the direct links below.",
+    "form": {
+      "name": "Your name",
+      "namePlaceholder": "How should I call you?",
+      "email": "Your email",
+      "emailPlaceholder": "you@example.com",
+      "message": "Message",
+      "messagePlaceholder": "Write here...",
+      "submit": "Send message",
+      "submitting": "Sending...",
+      "success": "Message sent! I'll reply within 24 hours.",
+      "error": "Something went wrong. Try again or email directly to cauardbs@gmail.com.",
+      "errorRateLimit": "Too many messages in a short time. Try again in 1 hour."
+    },
+    "validation": {
+      "nameMin": "Name must have at least 2 characters",
+      "emailInvalid": "Invalid email",
+      "messageMin": "Message must have at least 10 characters",
+      "messageMax": "Message is too long (max. 2000 characters)"
+    },
+    "fallback": "If the form fails, email me directly at cauardbs@gmail.com.",
+    "links": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js, Tailwind and shadcn/ui."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The address you visited doesn't exist here.",
+    "back": "Back to home"
+  }
+}

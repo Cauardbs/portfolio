@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Cauã Rodrigues — Desenvolvedor Front-End Júnior",
+    "description": "Desenvolvedor Front-End Júnior em Recife, PE. Construo interfaces web com React, Next.js e TypeScript. Disponível para remoto."
+  },
+  "nav": {
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "education": "Educação",
+    "contact": "Contato",
+    "skipToContent": "Pular para o conteúdo",
+    "toggleTheme": "Alternar tema",
+    "toggleLocale": "Alternar idioma"
+  },
+  "hero": {
+    "name": "Cauã Rodrigues",
+    "title": "Desenvolvedor Front-End Júnior",
+    "pitch": "Construo interfaces web com React, Next.js e foco em detalhes que convertem.",
+    "ctaProjects": "Ver projetos",
+    "ctaContact": "Falar comigo",
+    "location": "Recife, PE • Remoto",
+    "available": "Disponível para novas oportunidades"
+  },
+  "about": {
+    "title": "Sobre",
+    "p1": "Sou desenvolvedor front-end com experiência prática em React.js, Next.js, JavaScript, HTML5 e CSS3, atuando em projetos freelance e acadêmicos desde janeiro de 2024. Tenho vivência em metodologias ágeis (Scrum), integração com APIs REST e construção de interfaces responsivas e reutilizáveis.",
+    "p2": "Concluí o curso Tecnólogo em Análise e Desenvolvimento de Sistemas pela FIAP em fevereiro de 2026. Busco uma oportunidade júnior em um time de produto onde eu possa contribuir, crescer tecnicamente e entregar valor real aos usuários."
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Stack técnica do dia-a-dia",
+    "frontend": "Front-End",
+    "backend": "Back-End",
+    "tools": "Ferramentas & Práticas"
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Produtos que construí",
+    "viewLive": "Ver ao vivo",
+    "viewCode": "Código",
+    "codeOnRequest": "Código sob solicitação",
+    "inProduction": "Em produção",
+    "academic": "Acadêmico",
+    "lumi": {
+      "name": "Lumi",
+      "category": "SaaS em produção",
+      "description": "MicroSaaS para clínicas de estética em Recife. Agenda, ficha de cliente, lembretes automáticos pelo WhatsApp, tracking de pacotes de sessões e cobrança recorrente via Pix.",
+      "b1": "Arquitetura multi-tenant com Row-Level Security por clínica no Postgres",
+      "b2": "Integração com WhatsApp para lembretes automáticos 24h antes do agendamento",
+      "b3": "Sistema de pacotes com auto-consume de sessão ao criar agendamento",
+      "b4": "Cobrança recorrente via Pix (Asaas) com webhook de confirmação"
+    },
+    "saude": {
+      "name": "Plataforma de Saúde Emocional",
+      "category": "Projeto acadêmico — FIAP",
+      "description": "Aplicação full-stack desenvolvida para resolver desafio real proposto por empresa parceira da FIAP. Dashboard administrativo em React consumindo API REST em Spring Boot.",
+      "b1": "Dashboard React consumindo endpoints REST para exibição de dados em tempo real",
+      "b2": "API Java 17 + Spring Boot com autenticação via Spring Security",
+      "b3": "Persistência com Spring Data JPA e modelagem relacional com integridade referencial",
+      "b4": "Entregas incrementais via Scrum (Sprints) com Design Patterns e Clean Code"
+    }
+  },
+  "experience": {
+    "title": "Experiência",
+    "subtitle": "Trajetória profissional",
+    "freelance": {
+      "role": "Desenvolvedor Front-End — Freelance",
+      "period": "Jan 2024 – Presente",
+      "location": "Recife / Remoto",
+      "b1": "Desenvolvi páginas e aplicações web responsivas com React.js, Next.js, HTML5 e CSS3, garantindo experiência consistente em desktop e mobile",
+      "b2": "Criei componentes reutilizáveis em React aplicando boas práticas de organização de código e separação de responsabilidades",
+      "b3": "Implementei lógica de interação e consumo de dados via JavaScript, conectando interfaces a APIs REST",
+      "b4": "Conduzi levantamento de requisitos direto com clientes, traduzindo necessidades de negócio em entregas técnicas dentro do prazo"
+    }
+  },
+  "education": {
+    "title": "Educação",
+    "subtitle": "Formação acadêmica",
+    "fiap": {
+      "degree": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+      "institution": "FIAP — São Paulo (EAD)",
+      "period": "Concluído em Fev 2026",
+      "description": "Formação completa em desenvolvimento de sistemas com foco em práticas de mercado: Java, Spring Boot, React, banco de dados relacional, metodologias ágeis e projetos reais em parceria com empresas."
+    }
+  },
+  "contact": {
+    "title": "Contato",
+    "subtitle": "Vamos conversar",
+    "intro": "Estou aberto a oportunidades júnior front-end (remoto ou Recife). Me escreve pelo formulário ou pelos links diretos abaixo.",
+    "form": {
+      "name": "Seu nome",
+      "namePlaceholder": "Como você se chama?",
+      "email": "Seu email",
+      "emailPlaceholder": "voce@exemplo.com",
+      "message": "Mensagem",
+      "messagePlaceholder": "Escreve aqui...",
+      "submit": "Enviar mensagem",
+      "submitting": "Enviando...",
+      "success": "Mensagem enviada! Respondo em até 24h.",
+      "error": "Algo deu errado. Tenta de novo ou escreve direto para cauardbs@gmail.com.",
+      "errorRateLimit": "Muitas mensagens em pouco tempo. Tenta daqui a 1 hora."
+    },
+    "validation": {
+      "nameMin": "Nome precisa de ao menos 2 caracteres",
+      "emailInvalid": "Email inválido",
+      "messageMin": "Mensagem precisa de ao menos 10 caracteres",
+      "messageMax": "Mensagem muito longa (máx. 2000 caracteres)"
+    },
+    "fallback": "Se o formulário falhar, envie direto para cauardbs@gmail.com.",
+    "links": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "builtWith": "Construído com Next.js, Tailwind e shadcn/ui."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço que você acessou não existe por aqui.",
+    "back": "Voltar para a home"
+  }
+}
