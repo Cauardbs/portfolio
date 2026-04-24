@@ -4,6 +4,7 @@ import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { AboutSection } from "@/components/sections/about";
 import { HeroSection } from "@/components/sections/hero";
+import { ProjectsSection } from "@/components/sections/projects";
 import { SkillsSection } from "@/components/sections/skills";
 import { getDictionary, hasLocale, type Locale } from "./dictionaries";
 
@@ -24,6 +25,7 @@ export default async function Home({
         <HeroSection dict={dict} />
         <AboutSection dict={dict} />
         <SkillsSection dict={dict} />
+        <ProjectsSection dict={dict} />
       </main>
       <Footer dict={dict} />
     </>
