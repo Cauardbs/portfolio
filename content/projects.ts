@@ -44,8 +44,7 @@ export const projects: Project[] = [
       "PostgreSQL",
       "Scrum",
     ],
-    repoUrl: "https://github.com/Cauardbs",
-    repoStatus: "public",
+    repoStatus: "on-request",
     accentClass:
       "bg-[linear-gradient(135deg,oklch(0.7_0.15_250/0.35),oklch(0.6_0.2_320/0.18)_40%,oklch(0.21_0.006_285.885)_100%)]",
     monogram: "S+",

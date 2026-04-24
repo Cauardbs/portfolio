@@ -24,11 +24,11 @@ export default async function OpengraphImage({
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          padding: "80px",
-          background:
-            "radial-gradient(circle at 25% 20%, rgba(190,242,100,0.25), transparent 55%), #09090b",
+          padding: 80,
+          backgroundImage:
+            "radial-gradient(circle at 25% 20%, rgba(190,242,100,0.25), transparent 55%)",
+          backgroundColor: "#09090b",
           color: "#fafafa",
-          fontFamily: "Inter, system-ui, sans-serif",
         }}
       >
         <div
@@ -36,40 +36,47 @@ export default async function OpengraphImage({
             display: "flex",
             alignItems: "center",
             gap: 16,
-            fontSize: 20,
+            fontSize: 22,
             color: "#a1a1aa",
-            letterSpacing: "0.2em",
+            letterSpacing: 4,
             textTransform: "uppercase",
           }}
         >
-          <span
-            style={{
-              width: 12,
-              height: 12,
-              borderRadius: 999,
-              background: "#bef264",
-              display: "inline-block",
-            }}
-          />
-          cauã.dev
-        </div>
-
-        <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div
             style={{
-              fontSize: 96,
+              width: 14,
+              height: 14,
+              borderRadius: 999,
+              backgroundColor: "#bef264",
+              display: "flex",
+            }}
+          />
+          <div style={{ display: "flex" }}>cauã.dev</div>
+        </div>
+
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: 24,
+          }}
+        >
+          <div
+            style={{
+              display: "flex",
+              fontSize: 112,
               fontWeight: 600,
               lineHeight: 1,
-              letterSpacing: "-0.04em",
+              letterSpacing: -4,
             }}
           >
             {dict.hero.name}
           </div>
           <div
             style={{
+              display: "flex",
               fontSize: 36,
               color: "#bef264",
-              fontFamily: "JetBrains Mono, ui-monospace, monospace",
             }}
           >
             {"> "}
@@ -77,9 +84,10 @@ export default async function OpengraphImage({
           </div>
           <div
             style={{
+              display: "flex",
               fontSize: 26,
               color: "#d4d4d8",
-              maxWidth: 900,
+              maxWidth: 960,
               lineHeight: 1.4,
               marginTop: 12,
             }}
@@ -93,12 +101,14 @@ export default async function OpengraphImage({
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            fontSize: 20,
+            fontSize: 22,
             color: "#a1a1aa",
           }}
         >
-          <span>{dict.hero.location}</span>
-          <span style={{ color: "#bef264" }}>{dict.hero.available}</span>
+          <div style={{ display: "flex" }}>{dict.hero.location}</div>
+          <div style={{ display: "flex", color: "#bef264" }}>
+            {dict.hero.available}
+          </div>
         </div>
       </div>
     ),

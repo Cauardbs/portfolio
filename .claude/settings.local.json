@@ -18,7 +18,14 @@
       "Bash(mv app/layout.tsx \"app/[locale]/layout.tsx\")",
       "Bash(mv app/page.tsx \"app/[locale]/page.tsx\")",
       "Bash(npx tsc *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} → %{redirect_url}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} bytes=%{size_download}\\\\n\" http://localhost:3000/pt)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} bytes=%{size_download}\\\\n\" http://localhost:3000/en)",
+      "Bash(curl -s http://localhost:3000/pt)",
+      "Bash(curl *)",
+      "Bash(tail *)",
+      "Bash(taskkill //F //FI \"WindowTitle eq *next dev*\")"
     ]
   }
 }
