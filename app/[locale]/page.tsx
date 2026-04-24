@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { AboutSection } from "@/components/sections/about";
+import { EducationSection } from "@/components/sections/education";
+import { ExperienceSection } from "@/components/sections/experience";
 import { HeroSection } from "@/components/sections/hero";
 import { ProjectsSection } from "@/components/sections/projects";
 import { SkillsSection } from "@/components/sections/skills";
@@ -26,6 +28,8 @@ export default async function Home({
         <AboutSection dict={dict} />
         <SkillsSection dict={dict} />
         <ProjectsSection dict={dict} />
+        <ExperienceSection dict={dict} />
+        <EducationSection dict={dict} />
       </main>
       <Footer dict={dict} />
     </>
